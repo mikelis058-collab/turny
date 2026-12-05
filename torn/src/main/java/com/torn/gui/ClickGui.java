@@ -20,7 +20,7 @@ public class ClickGui extends Screen {
     private float scroll, scrollTarget, open = 0f;
     private boolean prevL, prevR;
     private final boolean[] prevKeys = new boolean[350];
-    private Module listening;
+    private com.torn.Module listening;
     private Setting.Num dragging;
     private int dragX, dragW;
 
