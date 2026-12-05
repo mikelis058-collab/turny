@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "tornmacros",
+  "version": "${version}",
+  "name": "Torn Macros",
+  "description": "Torn Macros client for Minecraft 1.21.11.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.torn.TornMacros"] },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
