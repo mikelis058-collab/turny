@@ -1,4 +1,3 @@
-
 name: Build Fabric Jar
 
 on:
@@ -22,13 +21,12 @@ jobs:
         with:
           java-version: '21'
           distribution: 'temurin'
-          cache: 'gradle'
 
-      - name: Grant execute permission for gradlew
-        run: chmod +x gradlew
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v4
 
       - name: Build mod jar
-        run: ./gradlew build
+        run: gradle build
 
       - name: Upload built jar
         uses: actions/upload-artifact@v4
